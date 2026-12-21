@@ -12,7 +12,7 @@ I build production-ready web, mobile, cloud, and AI systems — from system arch
   <a href="https://www.linkedin.com/in/nenad-kalicanin-23924119a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-Germany 🇩🇪 · Šabac, Serbia 🇷🇸 · German · English · Serbian · Spanish · Turkish
+· German · English · 
 
 </div>
 
