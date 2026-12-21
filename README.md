@@ -1,8 +1,7 @@
-<div align="center">
 
-# Hi 👋 I'm Nenad Kalicanin
+# Hi 👋 I'm Madita Dampha
 
-### Senior Full-Stack Engineer · AI Architect · Technical Mentor
+### Software Engineering/ Cloud Engineer 
 
 I build production-ready web, mobile, cloud, and AI systems — from system architecture and APIs to polished interfaces, CI/CD, and deployment.
 
@@ -20,201 +19,350 @@ Germany 🇩🇪 · Šabac, Serbia 🇷🇸 · German · English · Serbian · S
 ---
 
 ## About me
+## About Me
 
-- Full-stack engineer and AI architect with 8+ years in IT consulting
-- B.Sc. in Computer Science from TU Dortmund
-- 400+ developers mentored through software engineering, Python, Git, web technologies, and architecture
-- Experienced across frontend, backend, mobile, cloud infrastructure, security, and autonomous AI workflows
-- Currently building with Kara & Weiß
-- Open to senior engineering roles, AI consulting, and high-impact architecture collaborations
+- Aspiring Cloud Engineer and Software Engineer currently undergoing professional training
+- 20+ years of professional experience in sales, customer service, and team leadership
+- 6 years of international work experience in England, including leadership of a DACH team
+- 15+ years of bilingual professional experience in German and English
+- Experienced in employee onboarding, training, coaching, and call quality assurance
+- Extensive experience in inbound and outbound sales, customer email communication, and contract management
+- 3 years of experience developing customer service scripts and communication guidelines
+- Professional background in medical devices, telecommunications, fashion retail, and subscription sales
+- International professional experience with Charles Tyrwhitt in London
+- Currently developing skills in Python, Linux, Git, GitHub, HTML, CSS, software engineering, and cloud technologies
+- Passionate about technology, problem-solving, automation, and continuous learning
+- Open to future opportunities in Cloud Engineering, Software Engineering, and international technology environments
 
-## What I build
+## What I Build
+## Markdown
 
-| Area | Focus |
-| --- | --- |
-| AI & autonomous systems | Local LLMs, RAG pipelines, vector search, agent tooling, and multi-LLM workflows |
-| Full-stack products | Scalable web applications, SaaS platforms, APIs, dashboards, and e-commerce |
-| Mobile & cloud | Cross-platform Flutter applications, containerized services, CI/CD, AWS, and Azure |
-| Engineering quality | Clean architecture, testing, code review, accessibility, security, and maintainable delivery |
-| Teaching & mentoring | Practical software engineering, algorithms, Python, Git, React, Flutter, and technical communication |
+- Responsive websites and user-friendly web applications with HTML, CSS, and JavaScript
+- Python programs for problem-solving and automation
+- E-commerce websites with interactive shopping features
+- Practical software engineering and cloud computing projects
+- Currently developing Sprinkle Curls, an e-commerce platform for curly hair care and beauty products
+- Continuously expanding my knowledge of cloud infrastructure, APIs, Linux, Git, and DevOps
+
+
+## Currently Learning
+
+- Python
+- HTML & CSS
+- JavaScript
+- Linux & Bash
+- Git & GitHub
+- REST APIs & Postman
+- Cloud Computing
+- Software Engineering
+- DevOps Fundamentals
+
+## Area | Focus |
+|---|---|
+| Cloud Engineering | Cloud Computing, Infrastructure Fundamentals |
+| Software Engineering | Python, Programming Fundamentals, Problem-Solving |
+| Frontend Development | HTML, CSS, JavaScript, Responsive Web Design |
+| Backend Development | Python, REST APIs, Postman |
+| DevOps | Linux, Bash, Git, GitHub |
+| E-Commerce | Website Development, Shopping Cart Functionality |
+| Business & Sales | International Sales, Customer Experience, B2B & B2C |
+| Leadership & Training | Team Leadership, Employee Training, Quality Assurance |
+| Communication | Bilingual Communication in German and English |
 
 ## Selected work
 
-I design and ship complete product systems: user-facing applications, AI workflows, APIs, data layers, security boundaries, and production operations. The projects below represent the strongest combination of product thinking, full-stack engineering, AI integration, and real deployment work.
+## Selected Work
 
-### Bordai — AI-native workspace and automation canvas
+### Sprinkle Curls – E-Commerce Platform
+- Currently developing an online shop for curly hair care and beauty products
+- Responsive web design using HTML, CSS, and JavaScript
+- Interactive shopping cart, product categories, and customer-oriented design
 
-**Product surface:** [noticebook.karaweiss.org](https://noticebook.karaweiss.org) · internal product by [Kara & Weiß](https://karaweiss.org)
+### Python Programming Projects
+- Developing Python programs to solve practical programming challenges
+- Working with functions, loops, lists, and string manipulation
+- Exploring debugging, error handling, and automation
 
-Bordai is an AI-powered workspace that combines an infinite whiteboard, knowledge base, project system, automation layer, and developer control plane in one product.
+### Web Development Projects
+- Building responsive websites and login interfaces
+- Practicing modern web design and user-friendly layouts
 
-- **Product capabilities:** documents, tables, formulas, kanban boards, to-dos, tickets, schedules, websites, media, knowledge sources, analytics, agents, prompts, and deployment workflows as connected canvas nodes
-- **AI capabilities:** board-native chat and tool calling, per-board knowledge/RAG, autonomous agent runs, AI-generated topic boards, local-first model routing, adaptive model selection, cost tracking, and the Piepmatz voice interface
-- **Engineering focus:** safe-by-default writes, snapshots, additive scans, permission checks, authentication, provider boundaries, inspectable agent runs, and production-oriented testing
-- **Stack:** Nuxt 3, Vue 3, TypeScript, Tailwind, Supabase/Postgres, authentication, Vitest, Playwright, ESLint, and CI
-- **Status:** production platform undergoing an active migration and expansion
+### API Development & Testing
+- Learning REST API fundamentals
+- Practicing API requests and testing with Postman
 
-### KW Organizer — authenticated project and operations platform
+### Linux & Command Line Projects
+- Working with Linux commands, file management, and terminal operations
+- Developing foundational skills for cloud infrastructure and DevOps
 
-**Product surfaces:** [organizer.karaweiss.org](https://organizer.karaweiss.org) · [okk.karaweiss.org](https://okk.karaweiss.org)
+### Sprinkle Curls — E-Commerce Platform for Curly Hair Care & Beauty
 
-KW Organizer is a private workspace for project execution, calendar planning, documents, secrets, and operator-managed workflows.
+A personal web development project focused on creating a modern, user-friendly e-commerce experience for curly hair care, skincare, and beauty products.
 
-- **Core architecture:** authenticated Next.js application with domain-driven design and test-driven development
-- **Data layer:** Drizzle with SQLite in the personal deployment and a PostgreSQL-oriented organization deployment
-- **Product value:** brings planning, execution, documentation, and operational context into one controlled workspace
-- **Engineering focus:** ownership boundaries, protected workflows, migrations, deployment discipline, and maintainable internal tooling
-- **Source:** private repository; the product is actively used inside the Kara & Weiß platform ecosystem
+- Responsive web design using HTML, CSS, and JavaScript
+- Interactive shopping cart and product categories
+- Educational content for different curl types, hair care routines, and hairstyles
+- Social media integration and customer loyalty concepts
+- Customer-focused design combining my sales experience with my growing technical skills
 
-### AI App Store and agent product ecosystem
+**Status:** Currently in development
 
-**Product surfaces:** [apps.karaweiss.org](https://apps.karaweiss.org) · [aistore.karaweiss.org](https://aistore.karaweiss.org) · [agentstore.karaweiss.org](https://agentstore.karaweiss.org)
 
-The AI App Store is a curated marketplace and product layer for AI-powered applications, agents, and supporting services.
+**Product surface:** **Product surface:** Responsive e-commerce storefront, interactive product catalog, shopping cart, curl type guide, hair care and styling tips, beauty and skincare categories, TikTok integration, and birthday reward program.
 
-- **Product capabilities:** application discovery, curated product catalogues, marketing surfaces, app entry points, and integration with the broader Kara & Weiß platform
-- **Engineering focus:** separate product surfaces, versioned application delivery, protected access, and a clear boundary between catalogue, runtime, and deployment concerns
-- **Stack:** TypeScript and JavaScript with independently deployable web surfaces
-- **Status:** own product in active development with partially live surfaces
-- **Source:** private repositories; live domains document the product direction and user-facing surfaces
 
-### AI CLI and local-first LLM infrastructure
+- **Product capabilities:****Product capabilities:**
 
-**Product surfaces:** [aicli.karaweiss.org](https://aicli.karaweiss.org) · [aicli.nk-app.com](https://aicli.nk-app.com) · [llm.nk-app.com](https://llm.nk-app.com) · [agents.karaweiss.org](https://agents.karaweiss.org)
+- Product browsing and category-based navigation
+- Interactive shopping cart and order management
+- Responsive design for desktop, tablet, and mobile devices
+- Curl type identification and personalized hair care guidance
+- Hair care routines and hairstyle recommendations
+- TikTok integration and customer engagement
+- Birthday rewards and customer loyalty features
+- Planned secure checkout and payment integration
+- Scalable architecture for future feature expansion
 
-This platform connects a standalone developer CLI, agent runtime, model gateway, local inference, and owner-side observability.
+- **AI capabilities (planned):** AI-powered curl type recognition, personalized product recommendations, intelligent customer support chatbot, natural language product search, automated hair care routine suggestions, and AI-assisted customer service workflows.
 
-- **AI CLI:** Go-based \`ai\` hub with interactive agent chat, read-only planning, session continuation, governed work units, module control, and repository-aware workflows
-- **Runtime architecture:** separated model gateway and agent runtime, scoped daemon actions, permission modes, approval boundaries, cancellation, event streams, and per-application identities
-- **Model operations:** local Ollama, OpenAI-compatible endpoints, LiteLLM routing, verified capability reports, model discovery, inference smoke tests, and explicit free-only execution paths
-- **Developer tooling:** Graphify code indexing and query, repository context, bounded context attachment, agent telemetry, and safe execution contracts
-- **Security posture:** no credentials in the browser, no silent provider fallbacks, no automatic paid retries, bounded evidence, owner-only dashboards, and protected Cloudflare surfaces
-- **Stack:** Go, Python, JavaScript, local model runtimes, LiteLLM, Docker, Linux, systemd, Nginx, and Cloudflare Access
-- **Source:** private infrastructure repositories and local platform services
+- **Engineering focus:** **Engineering focus:** Responsive web development, modular code structure, reusable UI components, shopping cart logic, API integration, software testing and debugging, data security, and future cloud deployment.
 
-### KW Design — AI-assisted visual development environment
+- **Stack:** HTML5, CSS3, JavaScript, Git, GitHub, VS Code.
 
-**Product surfaces:** [design.karaweiss.org](https://design.karaweiss.org) · [design.nk-app.com](https://design.nk-app.com)
+**Planned extensions:** Python-based backend, REST API integration, database management, secure user authentication, payment processing, order and inventory management, AI-powered product recommendations, automated customer support, cloud deployment, and CI/CD pipelines.
 
-KW Design is an infinite board for designing Vue components, pages, and complete websites with live previews and an AI assistant.
+- **Status:** Active development — frontend prototype in progress, with planned backend integration, AI-powered features, and cloud deployment.
 
-- **Design workflow:** artboards, components, instances, pages, site layouts, design tokens, responsive previews, sharing, and Nuxt project export
-- **AI workflow:** create and edit components, build pages from a brief, generate site structures, restyle designs, and refine imported sections
-- **Web import:** capture a webpage, segment semantic sections, infer design tokens and accessibility signals, then rebuild components or compare them against pixel-diff references
-- **Safety model:** sandboxed preview frames, SSRF protection, scoped asset proxying, and isolated execution for user- or AI-authored components
-- **Stack:** Vue, Nuxt, TypeScript, CodeMirror, Playwright, Sharp, pixel comparison, and server-side rendering
+### Python Error Assistant — Debugging and Learning Tool
 
-### Music Playlist Studio — cache-first media organization
+A learning-oriented Python project designed to help identify common programming errors and improve debugging skills.
 
-**Product surface:** [music.nk-app.com](https://music.nk-app.com)
+- **Product surface:** Command-line debugging and learning assistant
+- **Product capabilities:** Support for identifying common Python errors and understanding error messages
+- **Engineering focus:** Python fundamentals, debugging, exception handling, and problem-solving
+- **Stack:** Python, VS Code, PyCharm, Terminal
+- **Planned extensions:** AI-assisted error explanations, automated correction suggestions, and a user-friendly web interface
+- **Status:** Learning project with planned further development
 
-Music Playlist Studio is a browser-based YouTube playlist organizer with a production API and a deliberate separation between cached library data and live mutations.
+ **Product surfaces:** Command-line interface (CLI), Python error diagnostics, terminal-based feedback, and a planned interactive web interface for beginner-friendly debugging.
+ 
+Python Error Assistant is a learning-oriented debugging tool designed to help beginner developers identify common Python errors, understand error messages, and improve their programming and problem-solving skills.
 
-- **Product capabilities:** playlist galleries, search, sorting, duplicate discovery, bounded loading, track selection, private playlist creation, sync states, and light/dark themes
-- **AI workflow:** reviewable plan previews for language- and content-targeted playlist changes; proposed mutations are shown before explicit execution
-- **Reliability:** cache-first library loading, background jobs, request IDs, reload recovery, bounded upstream calls, and clear partial-result states
-- **Security:** Cloudflare Access, server-side credentials, no personal library data in browser storage, and no automatic retry of interrupted mutations
-- **Stack:** JavaScript, HTML/CSS, Node.js, YouTube API integration, Nginx, systemd, Playwright, and backend tests
+- **Core architecture:** Lightweight Python-based command-line application focused on beginner-friendly debugging
+- **Data layer:** Local Python file analysis without requiring an external database
+- **Product value:** Helps beginner developers understand programming errors, improve coding skills, and develop independent problem-solving abilities
+- **Engineering focus:** Python fundamentals, error detection, debugging, exception handling, code readability, and maintainability
+- **Planned extensions:** AI-powered error explanations, automated correction suggestions, and an interactive web interface
+- **Source:** Personal learning project created with AI assistance as part of my professional development in Cloud Engineering and Software Engineering
+- **Status:** Initial prototype with planned further development
 
-### Casa Petrada — production e-commerce platform
+### Cloud & Software Engineering — Practical Learning Portfolio
 
-**Product surface:** [casa-petrada.de](https://casa-petrada.de) · development surface: [dev.karaweiss.org](https://dev.karaweiss.org)
+A continuously evolving portfolio of hands-on programming exercises, software development projects, and technical challenges completed during my professional training in Cloud Engineering and Software Engineering. My focus is on applying theoretical knowledge to practical solutions, strengthening my technical skills, and building a solid foundation in modern software development, cloud technologies, and automation.
 
-Casa Petrada is an e-commerce storefront for handmade Frida-Kahlo-themed products, with a modern storefront, administration tooling, and catalogue workflows.
+- **Core focus:** Python programming, software engineering fundamentals, web development, Linux, version control, and REST APIs
+- **Practical projects:** Python applications, responsive web interfaces, e-commerce development, debugging tools, and API testing
+- **Engineering focus:** Clean and maintainable code, analytical thinking, troubleshooting, software testing, and structured problem-solving
+- **Stack:** Python, HTML5, CSS3, JavaScript, Linux, Bash, Git, GitHub, VS Code, PyCharm, and Postman
+- **Planned extensions:** Cloud computing, AWS, Docker, Kubernetes, CI/CD pipelines, Infrastructure as Code (IaC), DevOps, and AI integration
+- **Professional strengths:** International sales experience, bilingual communication, team leadership, employee training, and customer-oriented problem-solving
+- **Status:** Currently pursuing professional training in Cloud Engineering and Software Engineering, with a strong commitment to continuous learning and hands-on development
 
-- **Frontend:** Nuxt 4 SSR storefront replacing the earlier Vite and Express implementation
-- **Operations:** read-only Next.js administration dashboard over Supabase/Postgres data
-- **Commerce features:** product catalogue, web/PDF catalogue support, product management, and the “Mai” workspace for ideas, specifications, waves, and tickets
-- **Engineering focus:** SSR performance, migration planning, database-backed administration, maintainable product workflows, and customer-facing delivery
-- **Stack:** TypeScript, HTML/CSS, Nuxt 4, Next.js, Supabase, and PostgreSQL
-- **Source:** private product repositories; the customer-facing domain is public
+**Product surfaces:** GitHub project repositories, Python command-line applications, responsive web prototypes, API testing environments, and technical learning documentation.
 
-### Dev-Native Cybersecurity and SecureScan
+The Cloud & Software Engineering Learning Portfolio is a growing collection of practical coding exercises, technical projects, and educational resources documenting my transition into the IT industry after more than 20 years of professional experience.
 
-**Public repository:** [dev-native-cybersecurity](https://github.com/nekagit/dev-native-cybersecurity)
+- **Project capabilities:** Python programming, responsive web development, debugging, API testing, Linux command-line operations, and version control
+- **Engineering focus:** Clean code, modular development, software testing, troubleshooting, maintainability, and structured problem-solving
+- **Stack:** Python, HTML5, CSS3, JavaScript, Linux, Bash, Git, GitHub, VS Code, PyCharm, and Postman
+- **Future direction:** Cloud architecture, AWS, containerization, DevOps, CI/CD pipelines, infrastructure automation, and AI integration
+- **Status:** Active learning portfolio — continuously expanding throughout my professional training
+- **Source:** Personal and educational projects, with selected repositories to be published on GitHub as my technical skills develop
 
-A developer-native cybersecurity workspace combining practical security education, a SecureScan SaaS MVP, and a startup operating playbook.
+### Command-Line Tools & Infrastructure Automation
 
-- **Learn:** a Docusaurus course with approximately 95 chapters covering practical application security and developer workflows
-- **SecureScan:** Next.js 15 security SaaS MVP with a product-oriented implementation path
-- **Startup layer:** business playbooks, go-to-market thinking, pricing, and delivery principles
-- **Stack:** TypeScript, Next.js, Docusaurus, Node.js, and security-focused product engineering
-- **Collaboration:** co-founded with a DevSecOps partner in Dortmund, Germany
+A practical learning area focused on command-line environments, version control, system operations, and the fundamentals of infrastructure automation.
 
-### Technical education and training systems
+- **Core focus:** Linux, Bash, PowerShell, Git, and terminal-based workflows
+- **Practical capabilities:** File and directory management, command execution, version control, Python script execution, and troubleshooting
+- **Engineering focus:** Efficient workflows, system fundamentals, reproducibility, and automation
+- **Stack:** Linux, Bash, PowerShell, Python, Git, GitHub, and VS Code
+- **Planned extensions:** Docker, Kubernetes, Terraform, AWS, automated deployments, and AI-assisted command-line workflows
+- **Status:** Active learning and practical experimentation
 
-**Public repositories:** [masterschool-material](https://github.com/nekagit/masterschool-material) · [ProjectX](https://github.com/nekagit/ProjectX) · **Delivery surface:** [teaching.nk-app.com](https://teaching.nk-app.com)
+**Product surfaces:** Terminal-based applications, Python scripts, GitHub repositories, and local development environments.
 
-My teaching work turns software engineering concepts into structured, testable learning experiences.
+This learning area focuses on command-line tools, system operations, version control, and the fundamentals of cloud infrastructure and automation.
 
-- **AI in Production:** material covering execution patterns, release manifests, structured output validation, environment separation, readiness checks, behaviour evaluations, and rollback decisions
-- **Python fundamentals:** a 100-function exercise set covering strings, collections, loops, mathematics, edge cases, code quality, and collaborative Git workflows
-- **Training delivery:** practical instruction in Python, object-oriented design, Git, web technologies, software architecture, testing, and clean code
-- **Engineering principle:** production readiness is demonstrated through behaviour, validation, observability, and rollback—not merely by having a running process
+- **Command-line tools:** Linux, Bash, PowerShell, and terminal-based workflows
+- **Developer tooling:** Git, GitHub, VS Code, PyCharm, and Postman
+- **Automation:** Python scripting and foundational automation concepts
+- **System operations:** File management, directory structures, command execution, and troubleshooting
+- **Security focus:** Developing an understanding of secure development practices, access management, and data protection
+- **Planned extensions:** Docker, Kubernetes, Terraform, AWS, CI/CD pipelines, and infrastructure automation
+- **Status:** Active learning and practical development
 
-### Music notation and algorithmic research
 
-**Project family:** ZekiMusic / TransposerAI · private research and product repositories
+### AI-Assisted Software Development
 
-This work explores music software, algorithmic transposition, and digital notation for Turkish classical music.
+Exploring how artificial intelligence can support modern software development, technical learning, and efficient problem-solving.
 
-- Web-based notation editor and sheet-music tooling
-- MusicXML parsing, transposition, and composition workflows
-- Interactive rendering with VexFlow and audio interaction with Tone.js
-- A domain where academic research, algorithms, frontend engineering, and creative software meet
+- AI-assisted coding and debugging
+- Code review and error analysis
+- Technical research and documentation
+- Structured problem-solving
+- Exploring AI-powered automation
+- Developing concepts for intelligent e-commerce applications
+- Continuous improvement of programming skills through practical experimentation
 
-### Public portfolio and engineering profile
 
-- [nenadkalicanin.com](https://nenadkalicanin.com) — portfolio, projects, experience, and professional credentials
-- [nekagit/nenadkalicanin.com](https://github.com/nekagit/nenadkalicanin.com) — public portfolio source
-- [Kara & Weiß](https://karaweiss.org) — company website and engineering work
-- [GitHub profile](https://github.com/nekagit) — public repositories, technical training material, and this profile README
+### Technical Education and Professional Development
+
+Currently completing professional training in Cloud Engineering and Software Engineering.
+
+- **Python:** Functions, loops, variables, lists, strings, modules, and debugging
+- **Web development:** HTML5, CSS3, JavaScript, and responsive interfaces
+- **Linux:** Command-line operations, file management, and system fundamentals
+- **APIs:** REST API fundamentals and Postman
+- **Version control:** Git and GitHub
+- **Learning objectives:** Cloud infrastructure, DevOps, automation, containerization, and software architecture
+
+
+### International Leadership, Training & Quality Assurance
+
+Over 20 years of professional experience in sales, customer service, employee development, and international business environments.
+
+- 6 years of professional experience in England, including DACH team leadership
+- 15 years of bilingual professional experience in German and English
+- Employee onboarding, training, coaching, and professional development
+- Call quality monitoring and quality assurance
+- 3 years of experience developing customer service and sales scripts
+- Inbound and outbound sales operations
+- Written and verbal customer communication
+- Customer relationship management
+- International collaboration and cross-cultural communication
+- Analytical thinking and customer-oriented problem-solving
+
 
 ## Experience
 
-| Period | Company | Focus |
+| Period | Company / Industry | Focus |
 | --- | --- | --- |
-| Current | [Kara & Weiß](https://karaweiss.org) | Co-founder & Full-Stack Developer |
-| Previous | OrgaTech GmbH | IT consulting and software development |
-| Previous | qmbase GmbH | Quality management and digital solutions |
-| Previous | bytes Coding GmbH | Software development, consulting, and training |
+| 2026 – Present | Cloud & Software Engineering Training | Professional development and hands-on technical projects |
+| 2025 – 2026 | Narev GmbH | Sales, appointment setting, closing, and educational services |
+| 2024 – 2025 | Lidl | Head Cashier, retail operations, and customer service |
+| 2022 – 2024 | Amevida GmbH | Telecommunications, customer consulting, and contract sales |
+| Previous | Charles Tyrwhitt, London | International customer service, sales, training, and quality assurance |
+| Previous | Medical Products Industry | Sales and customer consulting |
+| Previous | Telecommunications Industry | Landline and mobile contract sales |
+| Early Career | Publishing & Subscription Sales | Customer acquisition and subscription sales |
 
-## Tech stack
+
+## Tech Stack
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white" alt="PyCharm" />
 </p>
 
-**Frontend:** React, Next.js, Vue, Nuxt, TypeScript, HTML, CSS, Sass, Tailwind CSS, Pinia, Zustand
+### Current Technical Skills
 
-**Backend & data:** Python, FastAPI, Node.js, Bun, Java, Spring, C#, ASP.NET Core, PHP, Laravel, PostgreSQL, MySQL, MongoDB, GraphQL, REST APIs
+**Frontend:** HTML5, CSS3, JavaScript fundamentals, responsive web design
 
-**AI & security:** Local LLMs, RAG, vector databases, autonomous agents, OpenAI APIs, OWASP, secure application design
+**Programming:** Python fundamentals, functions, loops, modules, debugging
 
-**Cloud & DevOps:** AWS, Microsoft Azure, Docker, Kubernetes, Terraform, Azure DevOps, CI/CD, Linux
+**Developer tools:** Git, GitHub, VS Code, PyCharm, Postman
 
-**Mobile & quality:** Flutter, React Native, Cypress, testing, accessibility, code review, clean architecture
+**Systems:** Linux, Bash, PowerShell, command-line fundamentals
 
-## Education & credentials
+**APIs:** REST API fundamentals and API testing
 
-- **B.Sc. Computer Science** — TU Dortmund
-- **Microsoft Azure Fundamentals (AZ-900)**
+## Tech Stack ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
 
-## Let's connect
 
-If you are hiring for a senior engineering role, need help designing an AI-enabled product, or want to discuss a technical collaboration:
+### Future Learning Objectives
 
-- 📧 [nenad99@hotmail.de](mailto:nenad99@hotmail.de)
-- 🌐 [nenadkalicanin.com](https://nenadkalicanin.com)
-- 🏢 [Kara & Weiß](https://karaweiss.org)
-- 💼 [LinkedIn](https://www.linkedin.com/in/nenad-kalicanin-23924119a/)
-- 🐙 [GitHub](https://github.com/nekagit)
+- Amazon Web Services (AWS)
+- Microsoft Azure
+- Docker
+- Kubernetes
+- Terraform
+- Infrastructure as Code (IaC)
+- CI/CD pipelines
+- Database management
+- Cloud security
+- DevOps
+- Artificial intelligence and automation
 
-<sub>This is the profile README for <a href="https://github.com/nekagit">@nekagit</a>.</sub>
+
+## Professional Skills
+
+- International Sales & Customer Experience
+- Team Leadership & Employee Development
+- Quality Assurance & Performance Monitoring
+- Script Writing & Process Documentation
+- Customer Relationship Management
+- Analytical Thinking & Problem-Solving
+- Cross-Cultural Communication
+- Adaptability & Continuous Learning
+
+
+## Languages
+
+- 🇩🇪 German
+- 🇬🇧 English
+- 15 years of bilingual professional experience
+
+
+## Education & Credentials
+
+- **Cloud Engineering & Software Engineering** — Professional training, currently in progress
+- **International professional experience** — Germany and United Kingdom
+- **Professional background** — Sales, team leadership, employee training, and quality assurance
+- **
+
+
+
+## Career Objectives
+
+My goal is to combine my extensive international business experience, leadership skills, and customer-focused mindset with modern cloud technologies and software engineering.
+
+I am particularly interested in:
+
+- Cloud Engineering
+- Software Development
+- DevOps Engineering
+- Infrastructure Automation
+- AI-powered Applications
+- International Technology Environments
+
+
+## Let's Connect
+
+I am open to networking, collaborative learning, technical projects, mentorship, and future career opportunities in Cloud Engineering and Software Engineering.
+
+- 📧 Email: mdampha62@gmail.com
+- 💼 LinkedIn: YOUR_LINKEDIN_URL
+- 🐙 GitHub: YOUR_GITHUB_URL
+
+
+---
+
+> Technology is my next chapter. Experience is my foundation.
