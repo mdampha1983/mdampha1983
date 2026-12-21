@@ -5,20 +5,12 @@
 
 I build production-ready web, mobile, cloud, and AI systems — from system architecture and APIs to polished interfaces, CI/CD, and deployment.
 
-<p>
-  <a href="https://nenadkalicanin.com"><img src="https://img.shields.io/badge/Portfolio-nenadkalicanin.com-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://karaweiss.org"><img src="https://img.shields.io/badge/Company-Kara%20%26%20Wei%C3%9F-111827?style=for-the-badge&logo=link&logoColor=white" alt="Kara & Weiß" /></a>
-  <a href="mailto:contact@nenadkalicanin.com"><img src="https://img.shields.io/badge/Contact-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/nenad-kalicanin-23924119a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</p>
 
 · German · English · 
 
 </div>
 
----
 
-## About me
 ## About Me
 
 - Aspiring Cloud Engineer and Software Engineer currently undergoing professional training
